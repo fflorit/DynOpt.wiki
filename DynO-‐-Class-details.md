@@ -35,7 +35,7 @@ Class `DynO` has everything needed to add experimental data and suggest a new tr
 
 
 
-# Useful class variables:
+# Useful class variables
 - `X0`, `delta`, `period`, `phase`: current trajectory parameters [(d,) numpy arrays].
 - `GP`: gaussian process [SKLearn `GaussianProcessRegressor`].
 - `best_X_estim_hist`, `best_obj_estim_hist`, and `best_obj_std_estim_hist`: history of the GP-estimated optimum location [(d,) numpy array], value, and standard deviation, respectively.
