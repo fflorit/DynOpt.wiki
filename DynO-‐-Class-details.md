@@ -1,5 +1,8 @@
 Class `DynO` has everything needed to add experimental data and suggest a new trajectory.
 
+Import the class using:
+`from DynOpt.dyno import DynO`
+
 # Input
 ## Mandatory
 - `var_names`: (d,) list of input parameters' names, being d the domain dimensionality
