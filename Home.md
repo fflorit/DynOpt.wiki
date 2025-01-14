@@ -30,5 +30,5 @@ flowchart LR
         Iter --> R
     end
 
-    C --->|Yes| Z([Optimum reached])
+    C --->|Yes| Z([Optimum])
 ```
