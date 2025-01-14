@@ -6,7 +6,7 @@ DynOpt is a toolbox for chemical reaction optimization using dynamic experiments
 ``` mermaid
 flowchart LR
     B(("`Define
-    problem`")) ==> Ic{"`Type`"}
+    problem`")) ==> Ic{"`Init. type`"}
 
     subgraph Initialization
         Ic ===>|Dynamic| DI["`Invoke
